@@ -6,3 +6,4 @@ One line per published or refreshed guide: date · slug · primary keyword · wo
 2026-12-01 · convert-iphone-heic-photo-to-jpg-for-online-form · iphone photo heic to jpg for online form · 754 words · Apple Support "Using HEIF or HEVC media on Apple devices" (support.apple.com/en-us/116944); IBPS CRP PO/MT-XVI notification (30 Jun 2026) Annexure III
 2026-12-02 · remove-password-from-e-aadhaar-pdf · e-aadhaar pdf password remove · 658 words · UIDAI Aadhaar Online Services page (uidai.gov.in/en/aadhaar-online-services)
 2026-12-03 · reduce-pdf-size-without-losing-quality · reduce pdf size without losing quality · ~1000 words · NTA Information Bulletin JEE (Main) 2027 (cdnbbsr.s3waas.gov.in PDF, scanned-image upload sizes)
+2026-12-04 · merge-aadhaar-front-and-back-into-one-pdf · aadhaar front and back in one pdf · ~880 words · UIDAI Aadhaar Online Services page (uidai.gov.in/en/aadhaar-online-services)

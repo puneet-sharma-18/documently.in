@@ -36,7 +36,8 @@
     "primaryKeyword": "aadhaar front and back in one pdf",
     "tool": "jpg-to-pdf",
     "angle": "Two photos of a card into one upload-ready PDF on a phone, with the right page size and file size.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-04"
   },
   {
     "slug": "make-passport-size-photo-at-home-for-printing",
