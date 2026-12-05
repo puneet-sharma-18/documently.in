@@ -44,7 +44,8 @@
     "primaryKeyword": "passport size photo at home print",
     "tool": "passport-photo-sheet",
     "angle": "Taking the photo, cropping to 35×45 mm, printing a 4×6 sheet at a photo lab; cite the Passport Seva booklet for rules.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-05"
   },
   {
     "slug": "file-size-should-be-between-kb-error-fix",
