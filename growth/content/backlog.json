@@ -52,7 +52,8 @@
     "primaryKeyword": "file size should be between 20kb and 50kb",
     "tool": "compress-image",
     "angle": "Fix the portal error for both too-big and too-small files, including why KB means 1000 or 1024 bytes on different portals.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-06"
   },
   {
     "slug": "what-is-dpi-for-exam-photo",
