@@ -9,3 +9,4 @@ One line per published or refreshed guide: date · slug · primary keyword · wo
 2026-12-04 · merge-aadhaar-front-and-back-into-one-pdf · aadhaar front and back in one pdf · ~880 words · UIDAI Aadhaar Online Services page (uidai.gov.in/en/aadhaar-online-services)
 2026-12-05 · make-passport-size-photo-at-home-for-printing · passport size photo at home print · ~900 words · Passport Seva Application Form Instruction Booklet V3.0 (Photograph Dos and Donts, DPC/SPC/CSC)
 2026-12-06 · file-size-should-be-between-kb-error-fix · file size should be between 20kb and 50kb · 961 words (incl. front matter) · IBPS CRP PO/MT-XVI notification (30 Jun 2026) photo/signature upload instructions; NTA NEET (UG) 2026 Information Bulletin photo/signature specs
+2026-12-07 · what-is-dpi-for-exam-photo · 200 dpi photo for exam form · ~950 words · IBPS CRP PO/MT-XVI notification (30 Jun 2026) photo/signature/thumb/declaration specs and scanning section

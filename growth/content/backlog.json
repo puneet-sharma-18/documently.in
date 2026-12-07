@@ -60,7 +60,8 @@
     "primaryKeyword": "200 dpi photo for exam form",
     "tool": "resize-image",
     "angle": "DPI vs pixels vs KB in plain words, when a form's DPI rule matters, and how to set it.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-07"
   },
   {
     "slug": "scan-documents-with-phone-for-government-forms",
