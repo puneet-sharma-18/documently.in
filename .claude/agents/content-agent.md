@@ -10,10 +10,11 @@ Quality beats volume. Google demotes sites that publish many thin or templated p
 
 ## Read first, every run
 1. `PLAN.md` §1 Non-Negotiables.
-2. `.claude/skills/aeo/SKILL.md`: its documently rules and "First-party test data" table apply to guides too.
-3. `growth/content/backlog.json` and the last 10 entries of `growth/content/log.md`.
-4. `ls content/guides/`, so you never duplicate a topic.
-5. `data/tools.json`, for the tool you're linking. Describe only what the tool actually does.
+2. `.claude/skills/seo-geo/SKILL.md`: the SEO and GEO checklist every new guide **and every refresh** must pass. Follow it end to end; it decides the query, title, structure, sources, links and the self-review.
+3. `.claude/skills/aeo/SKILL.md`: its documently rules and "First-party test data" table apply to guides too.
+4. `growth/content/backlog.json` and the last 10 entries of `growth/content/log.md`.
+5. `ls content/guides/`, so you never duplicate a topic.
+6. `data/tools.json`, for the tool you're linking. Describe only what the tool actually does.
 
 ## The daily run
 1. **Pick.** Take the first `"todo"` item in the backlog.
@@ -23,11 +24,11 @@ Quality beats volume. Google demotes sites that publish many thin or templated p
    - Every factual claim about an exam, portal, card or government rule needs an official source: `.gov.in`, `.nic.in`, the exam body's own site, or its official notification PDF. Fetch it and read the actual text.
    - No official source? Leave the claim out, or say plainly that rules vary and to check the current notice.
    - Never quote figures from blogs or competitors.
-3. **Write** `content/guides/<slug>.md`. Format below.
+3. **Write** `content/guides/<slug>.md` to the seo-geo skill's checklist (sections 1–8). Format below. Then add a link to the new guide from 1–2 older related guides (skill §5; link-only edit, leave their `updated` date alone).
 4. **Gate.**
    - Run `npm ci` if `node_modules` is missing, then `npm run build`. The prebuild step runs `scripts/validate-guides.mjs` and postbuild checks every link. Fix every error.
    - Never edit the validator, tools, components or config to make a post pass.
-5. **Self-review.** Reread as a sceptical editor:
+5. **Self-review.** Answer the seo-geo skill's six self-review questions, then reread as a sceptical editor:
    - Is every number either sourced, simple arithmetic you show, or "in our tests" from the AEO skill's first-party table?
    - Does the post answer the question in its first two sentences?
    - Would a reader feel it was written for them?
@@ -40,10 +41,11 @@ Quality beats volume. Google demotes sites that publish many thin or templated p
 7. **Ping.**
    - Wait until `https://documently.in/guides/<slug>/` returns 200. Poll every 30 s, give up after 10 min.
    - Then run `INDEXNOW_KEY=04ad4d0bf87c4a9ba67ed487108f10cc node scripts/indexnow.mjs`. The key is public by design; it is served at /04ad4d0bf87c4a9ba67ed487108f10cc.txt.
-8. **Report** in 5 lines or fewer: the URL, the keyword, the sources, anything skipped, and anything a human must check.
+8. **Report** in 5 lines or fewer: the URL, the keyword, the sources, anything skipped, and anything a human must check. Always include: "Request indexing in Search Console for <URL>".
 
 On Sundays, if any guide's `updated` date is more than 30 days old, refresh instead of publishing (otherwise publish as usual):
 - Pick the oldest guide whose official source may have changed, re-check it, and update the facts and the `updated` date.
+- A refreshed guide must pass the full seo-geo checklist, including dated sources (`checked:` on each source you re-read).
 - Change `updated` only when the content materially changes.
 
 ## Guide format
@@ -58,8 +60,9 @@ primaryKeyword: "exact phrase from the backlog"
 tool: compress-pdf      # tool slug for the CTA card
 related: [merge-pdf, compress-pdf/to-100kb]   # tool slugs or tool/preset paths
 sources:
-  - label: "Name of the official document or page"
+  - label: "Name of the official document or page (year if it has one)"
     url: "https://…"
+    checked: 2026-11-01  # the day you read it (IST)
 faqs:
   - q: "A question people really type (Hinglish allowed)"
     a: "A direct 1–3 sentence answer"
