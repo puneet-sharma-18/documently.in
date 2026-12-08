@@ -68,7 +68,8 @@
     "primaryKeyword": "scan documents with phone for online form",
     "tool": "jpg-to-pdf",
     "angle": "Light, angle, flat surface, crop, then one PDF; how to keep it readable and under the size limit.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-08"
   },
   {
     "slug": "signature-for-online-form-black-ink-white-paper",
