@@ -76,7 +76,8 @@
     "primaryKeyword": "signature upload for online form",
     "tool": "exam-photo-signature",
     "angle": "Signing, photographing, cropping tight and hitting the KB range; common signature rejection causes.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-09"
   },
   {
     "slug": "watermark-documents-for-kyc-self-attested",

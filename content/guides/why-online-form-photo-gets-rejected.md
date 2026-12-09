@@ -61,7 +61,7 @@ Most exam portals want JPG or JPEG. Both the IBPS PO 2026 notice and the NEET UG
 | NEET UG 2026 | 10–200 KB | Not specified | JPG/JPEG |
 | SSC CGL 2026 | No photo upload; photo is captured live | — | — |
 
-Numbers change between exams and years, so treat this as an example and check the current notification for your exam. Ready presets for [IBPS PO](/exam-photo-signature/ibps-po/) and [NEET UG](/exam-photo-signature/neet-ug/) are set to these notices.
+Numbers change between exams and years, so treat this as an example and check the current notification for your exam. Ready presets for [IBPS PO](/exam-photo-signature/ibps-po/) and [NEET UG](/exam-photo-signature/neet-ug/) are set to these notices. For the signature alone, see how to [make and upload a signature for an online form](/guides/signature-for-online-form-black-ink-white-paper/).
 
 ## Photo problems that get a form rejected later
 

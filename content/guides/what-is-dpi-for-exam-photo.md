@@ -70,7 +70,7 @@ Forms differ and change every year, so use the numbers in your current notificat
 
 The DPI is written into the JPG header. In our tests, a 5.6 MB phone photo run through the IBPS PO preset came out at 200 × 230 pixels, 20.3 KB, at 200 DPI, inside the official range. The photo is processed in your browser and is not uploaded.
 
-If you are applying to IBPS PO, the [IBPS PO preset](/exam-photo-signature/ibps-po/) already holds the photo, signature, thumb and declaration sizes from the notification.
+If you are applying to IBPS PO, the [IBPS PO preset](/exam-photo-signature/ibps-po/) already holds the photo, signature, thumb and declaration sizes from the notification. To sign and photograph the signature itself, follow the [signature upload guide](/guides/signature-for-online-form-black-ink-white-paper/).
 
 ## What if the file is too big or too small after resizing?
 
