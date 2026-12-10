@@ -84,7 +84,8 @@
     "primaryKeyword": "watermark aadhaar copy for kyc",
     "tool": "watermark-pdf",
     "angle": "Why people mark copies 'For KYC only' and how to add the mark to a PDF without uploading it anywhere.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-10"
   },
   {
     "slug": "password-protect-pdf-before-sending",

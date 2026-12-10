@@ -75,3 +75,5 @@ If the portal wants an image instead of a PDF, or you need a front and back as o
 The same steps work for any PDF you can already open with a password, such as a bank statement or salary slip. The tool removes a password you know. It cannot guess or recover a forgotten one, so if you lost the password for another document, request a fresh copy from the sender.
 
 Only unlock documents that belong to you or that you are allowed to handle.
+
+If you are sending the unlocked copy to a bank or other receiver, you can [mark it with the purpose using a watermark](/guides/watermark-documents-for-kyc-self-attested/) first.

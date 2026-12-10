@@ -61,3 +61,5 @@ If the front and back are already separate PDF files, use [Merge PDF](/merge-pdf
 - Both sides are upright, in colour, and free of glare and cut-off corners.
 - File size is within the limit shown on the portal.
 - You have shared the file only where it is required.
+
+Before you share the finished PDF, consider [watermarking the Aadhaar copy with its purpose](/guides/watermark-documents-for-kyc-self-attested/), for example "For KYC with XYZ Bank only".
