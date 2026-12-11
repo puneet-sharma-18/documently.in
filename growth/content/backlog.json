@@ -92,7 +92,8 @@
     "primaryKeyword": "password protect pdf before email",
     "tool": "protect-pdf",
     "angle": "When to lock a PDF (salary slips, statements), choosing a password, and sharing it separately.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-11"
   },
   {
     "slug": "upload-only-one-page-of-a-pdf",

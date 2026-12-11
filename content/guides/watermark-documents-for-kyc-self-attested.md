@@ -70,3 +70,5 @@ Some receivers, such as a bank branch or a KYC portal, may ask for a clean copy 
 - Delete downloaded copies from shared devices once they are submitted.
 
 A watermark is a deterrent and a record of purpose. Someone with PDF editing software may be able to remove it, so it does not replace care about who receives the file.
+
+If the marked copy goes out by email, [lock it with a password first](/guides/password-protect-pdf-before-sending/) and share the password separately.

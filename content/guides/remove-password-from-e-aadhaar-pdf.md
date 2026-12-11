@@ -77,3 +77,4 @@ The same steps work for any PDF you can already open with a password, such as a 
 Only unlock documents that belong to you or that you are allowed to handle.
 
 If you are sending the unlocked copy to a bank or other receiver, you can [mark it with the purpose using a watermark](/guides/watermark-documents-for-kyc-self-attested/) first.
+If you plan to send a PDF by email, you can also [lock it with a password first](/guides/password-protect-pdf-before-sending/).
