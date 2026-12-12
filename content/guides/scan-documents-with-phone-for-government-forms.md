@@ -68,7 +68,7 @@ Open [Compress PDF](/compress-pdf/) and choose the limit from your form, for exa
 
 If the file shrinks but the text turns blurry, the limit may be too tight for that many pages. Options:
 
-- Upload only the pages the form asks for.
+- Upload only the pages the form asks for; [extract one page from a PDF](/guides/upload-only-one-page-of-a-pdf/) if your scan holds several documents.
 - Retake the photos with less empty background, then compress again.
 - Read [how to reduce PDF size without losing quality](/guides/reduce-pdf-size-without-losing-quality/) for more detail.
 

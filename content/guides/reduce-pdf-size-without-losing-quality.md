@@ -69,7 +69,7 @@ Useful habits:
 
 Shrink the problem instead of the pixels:
 
-1. **Send fewer pages.** Use [Split PDF](/split-pdf/) to keep only the pages the portal asks for.
+1. **Send fewer pages.** Use [Split PDF](/split-pdf/) to keep only the pages the portal asks for. Here is how to [extract just one page](/guides/upload-only-one-page-of-a-pdf/).
 2. **Rescan at lower resolution.** A very high-resolution scan makes a heavy file. If you scan with a phone app, choose a black-and-white or "document" mode.
 3. **Convert pages to images and check them.** [PDF to JPG](/pdf-to-jpg/) lets you look at each page one by one.
 

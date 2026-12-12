@@ -100,7 +100,8 @@
     "primaryKeyword": "extract one page from pdf",
     "tool": "split-pdf",
     "angle": "Pulling the one page a form wants (e.g. a marksheet page) out of a long scan.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-12"
   },
   {
     "slug": "fix-sideways-scanned-pdf",
