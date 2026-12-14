@@ -108,7 +108,8 @@
     "primaryKeyword": "scanned pdf pages sideways fix",
     "tool": "rotate-pdf",
     "angle": "Why scans come out sideways and how to fix only the wrong pages losslessly.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-14"
   },
   {
     "slug": "delete-pages-from-pdf-on-phone",
