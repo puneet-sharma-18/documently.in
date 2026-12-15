@@ -16,3 +16,4 @@ One line per published or refreshed guide: date · slug · primary keyword · wo
 2026-12-11 · password-protect-pdf-before-sending · password protect pdf before email · ~980 words (incl. front matter) · CERT-In Advisory CIAD-2022-0026 Password Management and Security (18 Oct 2022)
 2026-12-12 · upload-only-one-page-of-a-pdf · extract one page from pdf · ~770 words · IBPS CRP CSA notification (July 2025) Guidelines for Scanning and Upload of Documents (PDF, A4, 500 KB, documents at specified spaces only)
 2026-12-14 · fix-sideways-scanned-pdf · scanned pdf pages sideways fix · ~1100 words · IBPS CRP CSA notification (July 2025) Guidelines for Scanning and Upload of Documents (A4, 500 KB, clear and readable)
+2026-12-15 · delete-pages-from-pdf-on-phone · delete pages from pdf on phone · ~1000 words · IBPS CRP CSA notification (July 2025) Guidelines for Scanning and Upload of Documents (A4, 500 KB, clear and readable, specified spaces only)

@@ -116,7 +116,8 @@
     "primaryKeyword": "delete pages from pdf on phone",
     "tool": "organize-pdf",
     "angle": "Removing blank or wrong pages and reordering before uploading.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-15"
   },
   {
     "slug": "add-page-numbers-to-project-report-pdf",

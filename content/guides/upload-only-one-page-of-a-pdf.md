@@ -74,7 +74,7 @@ The same notice also asks that uploaded documents are "clear and readable". Extr
 
 ## What if the pages are in the wrong order or sideways?
 
-Splitting copies pages as they are. A page that was upside down stays upside down. To turn only the sideways pages upright, use [Rotate PDF](/rotate-pdf/) (see the guide on [fixing a sideways scanned PDF](/guides/fix-sideways-scanned-pdf/)). To delete blank pages or reorder pages before you extract, use [Organize PDF](/organize-pdf/), which shows a preview of every page. To rejoin separate pages into one file later, use [Merge PDF](/merge-pdf/).
+Splitting copies pages as they are. A page that was upside down stays upside down. To turn only the sideways pages upright, use [Rotate PDF](/rotate-pdf/) (see the guide on [fixing a sideways scanned PDF](/guides/fix-sideways-scanned-pdf/)). To delete blank pages or reorder pages before you extract, use [Organize PDF](/organize-pdf/), which shows a preview of every page (steps in the guide on [deleting pages from a PDF on your phone](/guides/delete-pages-from-pdf-on-phone/)). To rejoin separate pages into one file later, use [Merge PDF](/merge-pdf/).
 
 ## Quick checklist before you upload
 
