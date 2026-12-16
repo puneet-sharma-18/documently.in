@@ -74,7 +74,7 @@ Rotation also works in 90° steps only. It cannot straighten a page that is a fe
 
 If you also need to remove a blank page or move a page earlier, use [Organize PDF](/organize-pdf/). It shows a preview of every page, with buttons to move, rotate and remove each one, which is easier when the problems are scattered through the file. The guide on [deleting pages from a PDF on your phone](/guides/delete-pages-from-pdf-on-phone/) covers the remove step.
 
-If the finished file is over the portal's limit, run it through [Compress PDF](/compress-pdf/) and choose the limit printed on your form, such as [500 KB](/compress-pdf/to-500kb/). Rotate first, then compress, and check the size and page order at the end.
+If the finished file is over the portal's limit, run it through [Compress PDF](/compress-pdf/) and choose the limit printed on your form, such as [500 KB](/compress-pdf/to-500kb/). Rotate first, then compress, and check the size and page order at the end. For a long college report, [add page numbers](/guides/add-page-numbers-to-project-report-pdf/) after the pages are upright.
 
 ## Quick checklist before you upload
 

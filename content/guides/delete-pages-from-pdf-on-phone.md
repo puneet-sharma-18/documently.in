@@ -71,7 +71,7 @@ When a long PDF has far more pages to drop than to keep, deleting one by one is 
 
 Yes. Organize PDF also has arrows under each page to move it earlier or later, and a rotate button. That is useful when one sheet was scanned upside down, or two pages are in the wrong order. For a file where many pages are sideways, the guide on [fixing a sideways scanned PDF](/guides/fix-sideways-scanned-pdf/) covers rotating only the wrong pages.
 
-If your pages are spread across two files, join them first with [Merge PDF](/merge-pdf/), then open the combined file in Organize PDF and remove what you do not need.
+If your pages are spread across two files, join them first with [Merge PDF](/merge-pdf/), then open the combined file in Organize PDF and remove what you do not need. Once the page set is final, you can [add page numbers to a project report PDF](/guides/add-page-numbers-to-project-report-pdf/) so the count matches what you kept.
 
 ## What should I check before I upload the new PDF?
 

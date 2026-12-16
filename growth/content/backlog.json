@@ -124,7 +124,8 @@
     "primaryKeyword": "add page numbers to pdf project report",
     "tool": "add-page-numbers",
     "angle": "College project reports and theses: numbering style, skipping the cover page.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-16"
   },
   {
     "slug": "convert-pdf-to-jpg-when-portal-wants-image",
@@ -180,6 +181,41 @@
     "primaryKeyword": "photo ka size kb me kaise kare",
     "tool": "compress-image",
     "angle": "Hinglish-intent query; English body with a short Hinglish summary and Hinglish FAQ questions.",
+    "status": "todo"
+  },
+  {
+    "slug": "scholarship-form-documents-pdf-size-limit",
+    "primaryKeyword": "scholarship form documents pdf size",
+    "tool": "compress-pdf",
+    "angle": "Fitting income certificate, marksheet and Aadhaar copies into a scholarship portal's PDF limit; cite the portal's own instructions (scholarships.gov.in).",
+    "status": "todo"
+  },
+  {
+    "slug": "resume-pdf-under-1mb-for-job-portal",
+    "primaryKeyword": "resume pdf under 1mb for job portal",
+    "tool": "compress-pdf",
+    "angle": "Why a resume PDF is too big (embedded images, scans) and how to shrink it while staying readable; cite an official portal limit only if one is found.",
+    "status": "todo"
+  },
+  {
+    "slug": "photos-to-pdf-in-the-right-order",
+    "primaryKeyword": "multiple photos to one pdf in order",
+    "tool": "jpg-to-pdf",
+    "angle": "Selecting phone photos in the right order, fixing a wrong order, and keeping one PDF under the limit.",
+    "status": "todo"
+  },
+  {
+    "slug": "split-large-pdf-for-email-attachment-limit",
+    "primaryKeyword": "split large pdf for email attachment limit",
+    "tool": "split-pdf",
+    "angle": "Gmail's attachment limit (cite Google support) and splitting a big PDF into parts with Split PDF.",
+    "status": "todo"
+  },
+  {
+    "slug": "remove-page-from-merged-pdf-before-upload",
+    "primaryKeyword": "remove one page from merged pdf",
+    "tool": "organize-pdf",
+    "angle": "Spotting and removing a wrong page after merging, then re-checking page order and size.",
     "status": "todo"
   }
 ]
