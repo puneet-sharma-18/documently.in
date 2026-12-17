@@ -75,4 +75,6 @@ IBPS also tells applicants to scan at 200 DPI or more, in true colour, then crop
 - **Do not change your signature.** The signature on your admit card or attendance sheet must match the uploaded one.
 - **Do not leave a page border or table in the shot.** Crop it out first.
 
+If your signature is saved inside a PDF, [convert the PDF page to JPG](/guides/convert-pdf-to-jpg-when-portal-wants-image/) first, then crop it.
+
 If your exam needs a signature in a particular place, such as a triple signature or a thumb impression, follow that notice and use the matching preset.

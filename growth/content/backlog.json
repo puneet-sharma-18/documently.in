@@ -132,7 +132,8 @@
     "primaryKeyword": "convert pdf to jpg for upload",
     "tool": "pdf-to-jpg",
     "angle": "When a portal only accepts JPG but you have a PDF certificate; resolution and size tips.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-17"
   },
   {
     "slug": "crop-signature-from-photo",
