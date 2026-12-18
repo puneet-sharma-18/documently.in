@@ -24,6 +24,8 @@ faqs:
 
 Most iPhones save photos as HEIF (usually a `.heic` file) by default, while many Indian exam and job portals ask only for JPG. Open [Convert Image](/convert-image/), select the photo, keep JPG as the output and tap Convert, then fix the KB size if the form also has a limit.
 
+If your file ends in `.webp` instead, see the [WebP to JPG guide](/guides/webp-to-jpg-why-forms-reject-webp/).
+
 ## Why does my iPhone photo get rejected?
 
 Apple's iPhone camera has two capture settings. The High Efficiency setting uses the HEIF format for photos, which Apple says offers better compression than JPEG. The Most Compatible setting uses JPEG instead.

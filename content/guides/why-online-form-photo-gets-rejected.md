@@ -51,7 +51,7 @@ Some forms set exact dimensions. IBPS PO 2026 lists 200 × 230 pixels for the ph
 
 ### The format is wrong
 
-Most exam portals want JPG or JPEG. Both the IBPS PO 2026 notice and the NEET UG 2026 bulletin ask for the photo in JPG/JPEG. iPhone photos are often saved as HEIC, and images saved from websites are often WebP. Use [Convert Image](/convert-image/) to turn them into JPG first.
+Most exam portals want JPG or JPEG. Both the IBPS PO 2026 notice and the NEET UG 2026 bulletin ask for the photo in JPG/JPEG. iPhone photos are often saved as HEIC, and images saved from websites are often WebP. Use [Convert Image](/convert-image/) to turn them into JPG first; the [WebP to JPG guide](/guides/webp-to-jpg-why-forms-reject-webp/) has the steps.
 
 ### What three recent notices ask for
 

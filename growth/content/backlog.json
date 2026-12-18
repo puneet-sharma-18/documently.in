@@ -140,21 +140,24 @@
     "primaryKeyword": "crop signature from photo",
     "tool": "crop-image",
     "angle": "Getting a clean signature crop from a phone photo of paper.",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "Same search intent as the published signature-for-online-form guide (crop tight to the ink) and the crop-image tool page."
   },
   {
     "slug": "cm-to-pixels-for-passport-photo",
     "primaryKeyword": "3.5 x 4.5 cm in pixels",
     "tool": "resize-image",
     "angle": "The arithmetic (cm → inches → pixels at a DPI) with a worked table; show the maths.",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "The cm-to-pixel formula and 3.5x4.5 cm table are already covered in what-is-dpi-for-exam-photo and the resize-image tool page."
   },
   {
     "slug": "webp-to-jpg-why-forms-reject-webp",
     "primaryKeyword": "webp to jpg for online form",
     "tool": "convert-image",
     "angle": "Why images saved from WhatsApp or the web are WebP and how to turn them into JPG.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-18"
   },
   {
     "slug": "black-and-white-pdf-of-scanned-documents",
