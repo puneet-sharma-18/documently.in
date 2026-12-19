@@ -48,7 +48,7 @@ These are results for that one file. Your PDF may land differently, so read the 
 
 1. Open [Compress PDF](/compress-pdf/) in your browser and select the PDF.
 2. Pick **Target size** and tap the limit from your form, such as 200 KB. If you are unsure, choose **Quality level** and start with Balanced.
-3. If the pages are black-and-white documents, turn on **Black & white**. Grayscale pages are much lighter than colour.
+3. If the pages are black-and-white documents, turn on **Black & white**. Grayscale pages are much lighter than colour. Check first [when black and white is allowed](/guides/black-and-white-pdf-of-scanned-documents/).
 4. Tap **Compress** and wait. The first time, the compression engine (about 11 MB) downloads once.
 5. Check the new size, then download.
 6. Open the compressed file and zoom in on stamps, signatures and small print before you upload it.

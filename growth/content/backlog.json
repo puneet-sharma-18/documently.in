@@ -164,7 +164,8 @@
     "primaryKeyword": "convert scanned pdf to black and white",
     "tool": "compress-pdf",
     "angle": "When greyscale is acceptable, how much smaller it gets, and when to keep colour.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-19"
   },
   {
     "slug": "combine-marksheets-into-one-pdf",
@@ -220,6 +221,41 @@
     "primaryKeyword": "remove one page from merged pdf",
     "tool": "organize-pdf",
     "angle": "Spotting and removing a wrong page after merging, then re-checking page order and size.",
+    "status": "todo"
+  },
+  {
+    "slug": "left-thumb-impression-upload-for-exam-form",
+    "primaryKeyword": "left thumb impression upload for exam form",
+    "tool": "exam-photo-signature",
+    "angle": "Making and scanning a clean thumb impression for the IBPS-style form (240x240 px, KB range); cite the IBPS notification.",
+    "status": "todo"
+  },
+  {
+    "slug": "handwritten-declaration-upload-for-bank-exam",
+    "primaryKeyword": "handwritten declaration upload for bank exam",
+    "tool": "exam-photo-signature",
+    "angle": "Writing, photographing and sizing the declaration (800x400 px, KB range) and the rejection traps such as capitals or someone else's writing; cite the IBPS notification.",
+    "status": "todo"
+  },
+  {
+    "slug": "combine-jpg-and-pdf-into-one-pdf",
+    "primaryKeyword": "combine jpg and pdf into one pdf",
+    "tool": "jpg-to-pdf",
+    "angle": "Mixing photo scans with existing PDFs: convert photos with JPG to PDF, then Merge PDF in order, and check the size.",
+    "status": "todo"
+  },
+  {
+    "slug": "convert-png-to-jpg-for-online-form",
+    "primaryKeyword": "convert png to jpg for online form",
+    "tool": "convert-image",
+    "angle": "Why a form that wants JPG rejects PNG screenshots, converting, and checking the KB range afterwards.",
+    "status": "todo"
+  },
+  {
+    "slug": "remove-password-from-bank-statement-pdf",
+    "primaryKeyword": "remove password from bank statement pdf",
+    "tool": "unlock-pdf",
+    "angle": "Unlocking a password-protected statement you own, using Unlock PDF in the browser; no bank-specific passwords are claimed unless an official bank page states the format.",
     "status": "todo"
   }
 ]

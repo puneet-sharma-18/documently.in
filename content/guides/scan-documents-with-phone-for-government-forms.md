@@ -77,7 +77,7 @@ If the file shrinks but the text turns blurry, the limit may be too tight for th
 - Every page is upright, in focus and fully inside the frame.
 - Small text is readable when you zoom in.
 - The file format, page size and KB limit match your notification.
-- Colour or black and white follows what the form says.
+- Colour or black and white follows what the form says; see [when a black and white scan is allowed](/guides/black-and-white-pdf-of-scanned-documents/).
 - You checked the preview after uploading, as the IBPS notice advises.
 
 Rules change with each recruitment cycle, so always check the current notice for your exam.
