@@ -2,15 +2,17 @@
 title: "Photo Rejected in Online Form? Causes and Fixes"
 description: "Most form photos fail on file size in KB, pixel size or format, or on background, face area or blur. Find which one hit you and fix it on your phone."
 date: 2026-10-31
-updated: 2026-10-31
+updated: 2026-12-20
 primaryKeyword: "photo rejected in online form"
 tool: exam-photo-signature
 related: [exam-photo-signature/ibps-po, exam-photo-signature/neet-ug, convert-image, compress-image]
 sources:
   - label: "IBPS CRP PO/MT-XVI notification (30 June 2026), Annexure III: Guidelines for Scanning and Upload of Documents"
     url: "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
+    checked: 2026-12-20
   - label: "NTA NEET (UG) 2026 Information Bulletin, Chapter 3: photograph, signature and live photo instructions"
     url: "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf"
+    checked: 2026-12-20
   - label: "SSC Combined Graduate Level Examination 2026 notice, paras 9.3–9.6"
     url: "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2025.pdf"
 faqs:
@@ -68,8 +70,8 @@ Numbers change between exams and years, so treat this as an example and check th
 These pass the upload check but can still sink an application.
 
 - **Wrong background.** IBPS PO 2026 wants a light-coloured, preferably white, background. NEET UG 2026 asks for a white background.
-- **Face too small.** NEET UG 2026 says 80% of the image should be the candidate's face, with ears visible and no mask. A full-length or half-body shot fails this even at the right KB.
-- **Blurred or smudged.** IBPS PO 2026 says an application can be rejected if the face in the photograph is unclear or smudged.
+- **Face too small.** NEET UG 2026 says 80% of the image should be the candidate's face, with ears visible and no mask. The bulletin allows the photo in colour or black and white, but IBPS PO 2026 asks for a colour photo, so follow your own notice. A full-length or half-body shot fails this even at the right KB.
+- **Blurred or smudged.** The IBPS PO 2026 notification says that if the face in the photograph, or the signature, is unclear or smudged, the candidate's application form shall be rejected.
 - **Caps, hats or dark glasses.** IBPS PO 2026 doesn't accept caps, hats or dark glasses; religious headwear is allowed if it doesn't cover the face. NEET UG 2026 allows spectacles only if you wear them regularly. For the SSC CGL 2026 live photo, the notice says no cap, mask or spectacles.
 - **Old or edited photos.** NEET UG 2026 asked for a photo taken on or after 1 January 2026, and says Polaroid and computer-generated photos are not acceptable.
 - **A photo of a photo.** SSC CGL 2026 captures your photo live and says applications where the candidate captured a pre-existing photograph will be rejected.
@@ -93,4 +95,4 @@ These pass the upload check but can still sink an application.
 
 In our tests with the IBPS PO preset, a 5.6 MB phone photo came out at 200 × 230 px and 20.3 KB, inside the official 20–50 KB range. The photo is processed in your browser and never uploaded.
 
-After uploading, look at the preview on the portal. IBPS PO 2026 tells candidates to check the uploaded image and re-upload it if it's unclear, so use that preview before you pay and submit.
+After uploading, look at the preview on the portal. IBPS PO 2026 says the preview helps you judge the image quality and that an unclear or smudged image should be re-uploaded, so use that preview before you pay and submit. If the file is over the limit, the same notice suggests lowering the scan settings such as DPI and number of colours; resizing and compressing in the tool does the same job.
