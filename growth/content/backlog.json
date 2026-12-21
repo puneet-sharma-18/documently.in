@@ -172,7 +172,8 @@
     "primaryKeyword": "combine marksheets into one pdf",
     "tool": "merge-pdf",
     "angle": "Ordering 10th, 12th and degree marksheets into one file under the size limit.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-21"
   },
   {
     "slug": "pdf-size-kam-kaise-kare",

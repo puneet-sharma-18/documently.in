@@ -53,7 +53,7 @@ In our tests, a 6-page scanned PDF of 5.16 MB came down to 154 KB with the 200 K
 
 ## What if I already have two separate PDFs?
 
-If the front and back are already separate PDF files, use [Merge PDF](/merge-pdf/) to join them into one file in the order you choose. Pages are copied as they are, without re-compression.
+If the front and back are already separate PDF files, use [Merge PDF](/merge-pdf/) to join them into one file in the order you choose. Pages are copied as they are, without re-compression. The same steps work for [combining marksheets into one PDF](/guides/combine-marksheets-into-one-pdf/).
 
 ## Quick checklist before you upload
 

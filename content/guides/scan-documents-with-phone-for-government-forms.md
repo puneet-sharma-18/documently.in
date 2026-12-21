@@ -60,7 +60,7 @@ If the form asks for an A4 page, choose A4 in the next step. The tool places you
 
 Phone camera rotation is respected, so sideways photos should come out upright. iPhone HEIC photos are not supported yet; use [this HEIC guide](/guides/convert-iphone-heic-photo-to-jpg-for-online-form/) first.
 
-If your pages are already separate PDFs, join them with [Merge PDF](/merge-pdf/).
+If your pages are already separate PDFs, join them with [Merge PDF](/merge-pdf/). For a worked example with several marksheets, see [how to combine marksheets into one PDF](/guides/combine-marksheets-into-one-pdf/).
 
 ## What if the PDF is over the size limit?
 
