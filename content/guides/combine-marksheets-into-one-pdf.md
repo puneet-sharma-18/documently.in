@@ -63,7 +63,7 @@ This table is a suggestion, not an official rule. An officer checking your file 
 
 Possibly. Merge PDF copies pages as they are, without re-compression, so the merged file is about the sum of the files you put in. As simple arithmetic: five scans of 300 KB each give a PDF of about 1.5 MB (5 × 300 KB).
 
-If the total crosses the limit, open [Compress PDF](/compress-pdf/) and pick the limit shown on the form, such as [1 MB](/compress-pdf/to-1mb/) or [500 KB](/compress-pdf/to-500kb/). In our tests, a 6-page scanned PDF of 5.16 MB came down to 284 KB with the 500 KB target and 877 KB with the 1 MB target. That was one test file, so your result will differ.
+If the total crosses the limit, open [Compress PDF](/compress-pdf/) and pick the limit shown on the form, such as [1 MB](/compress-pdf/to-1mb/) or [500 KB](/compress-pdf/to-500kb/). For scholarship forms, see [fitting documents into a scholarship portal's size limit](/guides/scholarship-form-documents-pdf-size-limit/). In our tests, a 6-page scanned PDF of 5.16 MB came down to 284 KB with the 500 KB target and 877 KB with the 1 MB target. That was one test file, so your result will differ.
 
 After compressing, zoom in on the marks, roll number and seal on each page. Marks that are no longer readable are a bigger risk than a file that is a little over the limit. If a page is too blurry, compress less or rescan that page.
 

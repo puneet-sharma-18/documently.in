@@ -180,21 +180,24 @@
     "primaryKeyword": "pdf ka size kaise kam kare",
     "tool": "compress-pdf",
     "angle": "Hinglish-intent query; English body with a short Hinglish summary and Hinglish FAQ questions.",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "Same search intent as published guide reduce-pdf-size-without-losing-quality (which already has Hinglish FAQs) and the compress-pdf tool page."
   },
   {
     "slug": "photo-ka-size-kb-me-kaise-kare",
     "primaryKeyword": "photo ka size kb me kaise kare",
     "tool": "compress-image",
     "angle": "Hinglish-intent query; English body with a short Hinglish summary and Hinglish FAQ questions.",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "Same intent as guide file-size-should-be-between-kb-error-fix and the compress-image tool and preset pages."
   },
   {
     "slug": "scholarship-form-documents-pdf-size-limit",
     "primaryKeyword": "scholarship form documents pdf size",
     "tool": "compress-pdf",
     "angle": "Fitting income certificate, marksheet and Aadhaar copies into a scholarship portal's PDF limit; cite the portal's own instructions (scholarships.gov.in).",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-22"
   },
   {
     "slug": "resume-pdf-under-1mb-for-job-portal",

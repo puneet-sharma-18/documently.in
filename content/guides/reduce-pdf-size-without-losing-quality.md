@@ -79,4 +79,4 @@ Limits vary by exam and year, so always read the current notification. As one ex
 
 Note both halves of that rule: the file must be small enough, and the text must still be legible. A 50 KB PDF that cannot be read can be rejected as readily as a 5 MB one, which is why a measured target and a zoomed check beat shrinking as far as possible.
 
-For a limit like that, a 200 KB or 300 KB target usually leaves room for a readable page. Compress, zoom in, and only go smaller if the portal demands it.
+Scholarship applicants can read how to [fit documents into a scholarship portal's limit](/guides/scholarship-form-documents-pdf-size-limit/). For a limit like that, a 200 KB or 300 KB target usually leaves room for a readable page. Compress, zoom in, and only go smaller if the portal demands it.
