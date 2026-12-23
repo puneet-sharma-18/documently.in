@@ -1,265 +1,305 @@
 [
-  {
-    "slug": "why-online-form-photo-gets-rejected",
-    "primaryKeyword": "photo rejected in online form",
-    "tool": "exam-photo-signature",
-    "angle": "The common rejection causes (size in KB, pixel size, background, face area, format) and how to fix each one.",
-    "status": "published",
-    "publishedOn": "2026-10-31"
-  },
-  {
-    "slug": "convert-iphone-heic-photo-to-jpg-for-online-form",
-    "primaryKeyword": "iphone photo heic to jpg for online form",
-    "tool": "convert-image",
-    "angle": "Why iPhone photos are HEIC, why portals reject them, and how to get a JPG on iPhone and on Android/PC.",
-    "status": "published",
-    "publishedOn": "2026-12-01"
-  },
-  {
-    "slug": "remove-password-from-e-aadhaar-pdf",
-    "primaryKeyword": "e-aadhaar pdf password remove",
-    "tool": "unlock-pdf",
-    "angle": "The e-Aadhaar password format from UIDAI (verify on uidai.gov.in), opening it, and saving an unlocked copy for uploads.",
-    "status": "published",
-    "publishedOn": "2026-12-02"
-  },
-  {
-    "slug": "reduce-pdf-size-without-losing-quality",
-    "primaryKeyword": "reduce pdf size without losing quality",
-    "tool": "compress-pdf",
-    "angle": "What actually makes a PDF big (scanned images vs text), what compression changes, and how to keep text sharp.",
-    "status": "published",
-    "publishedOn": "2026-12-03"
-  },
-  {
-    "slug": "merge-aadhaar-front-and-back-into-one-pdf",
-    "primaryKeyword": "aadhaar front and back in one pdf",
-    "tool": "jpg-to-pdf",
-    "angle": "Two photos of a card into one upload-ready PDF on a phone, with the right page size and file size.",
-    "status": "published",
-    "publishedOn": "2026-12-04"
-  },
-  {
-    "slug": "make-passport-size-photo-at-home-for-printing",
-    "primaryKeyword": "passport size photo at home print",
-    "tool": "passport-photo-sheet",
-    "angle": "Taking the photo, cropping to 35×45 mm, printing a 4×6 sheet at a photo lab; cite the Passport Seva booklet for rules.",
-    "status": "published",
-    "publishedOn": "2026-12-05"
-  },
-  {
-    "slug": "file-size-should-be-between-kb-error-fix",
-    "primaryKeyword": "file size should be between 20kb and 50kb",
-    "tool": "compress-image",
-    "angle": "Fix the portal error for both too-big and too-small files, including why KB means 1000 or 1024 bytes on different portals.",
-    "status": "published",
-    "publishedOn": "2026-12-06"
-  },
-  {
-    "slug": "what-is-dpi-for-exam-photo",
-    "primaryKeyword": "200 dpi photo for exam form",
-    "tool": "resize-image",
-    "angle": "DPI vs pixels vs KB in plain words, when a form's DPI rule matters, and how to set it.",
-    "status": "published",
-    "publishedOn": "2026-12-07"
-  },
-  {
-    "slug": "scan-documents-with-phone-for-government-forms",
-    "primaryKeyword": "scan documents with phone for online form",
-    "tool": "jpg-to-pdf",
-    "angle": "Light, angle, flat surface, crop, then one PDF; how to keep it readable and under the size limit.",
-    "status": "published",
-    "publishedOn": "2026-12-08"
-  },
-  {
-    "slug": "signature-for-online-form-black-ink-white-paper",
-    "primaryKeyword": "signature upload for online form",
-    "tool": "exam-photo-signature",
-    "angle": "Signing, photographing, cropping tight and hitting the KB range; common signature rejection causes.",
-    "status": "published",
-    "publishedOn": "2026-12-09"
-  },
-  {
-    "slug": "watermark-documents-for-kyc-self-attested",
-    "primaryKeyword": "watermark aadhaar copy for kyc",
-    "tool": "watermark-pdf",
-    "angle": "Why people mark copies 'For KYC only' and how to add the mark to a PDF without uploading it anywhere.",
-    "status": "published",
-    "publishedOn": "2026-12-10"
-  },
-  {
-    "slug": "password-protect-pdf-before-sending",
-    "primaryKeyword": "password protect pdf before email",
-    "tool": "protect-pdf",
-    "angle": "When to lock a PDF (salary slips, statements), choosing a password, and sharing it separately.",
-    "status": "published",
-    "publishedOn": "2026-12-11"
-  },
-  {
-    "slug": "upload-only-one-page-of-a-pdf",
-    "primaryKeyword": "extract one page from pdf",
-    "tool": "split-pdf",
-    "angle": "Pulling the one page a form wants (e.g. a marksheet page) out of a long scan.",
-    "status": "published",
-    "publishedOn": "2026-12-12"
-  },
-  {
-    "slug": "fix-sideways-scanned-pdf",
-    "primaryKeyword": "scanned pdf pages sideways fix",
-    "tool": "rotate-pdf",
-    "angle": "Why scans come out sideways and how to fix only the wrong pages losslessly.",
-    "status": "published",
-    "publishedOn": "2026-12-14"
-  },
-  {
-    "slug": "delete-pages-from-pdf-on-phone",
-    "primaryKeyword": "delete pages from pdf on phone",
-    "tool": "organize-pdf",
-    "angle": "Removing blank or wrong pages and reordering before uploading.",
-    "status": "published",
-    "publishedOn": "2026-12-15"
-  },
-  {
-    "slug": "add-page-numbers-to-project-report-pdf",
-    "primaryKeyword": "add page numbers to pdf project report",
-    "tool": "add-page-numbers",
-    "angle": "College project reports and theses: numbering style, skipping the cover page.",
-    "status": "published",
-    "publishedOn": "2026-12-16"
-  },
-  {
-    "slug": "convert-pdf-to-jpg-when-portal-wants-image",
-    "primaryKeyword": "convert pdf to jpg for upload",
-    "tool": "pdf-to-jpg",
-    "angle": "When a portal only accepts JPG but you have a PDF certificate; resolution and size tips.",
-    "status": "published",
-    "publishedOn": "2026-12-17"
-  },
-  {
-    "slug": "crop-signature-from-photo",
-    "primaryKeyword": "crop signature from photo",
-    "tool": "crop-image",
-    "angle": "Getting a clean signature crop from a phone photo of paper.",
-    "status": "skipped",
-    "reason": "Same search intent as the published signature-for-online-form guide (crop tight to the ink) and the crop-image tool page."
-  },
-  {
-    "slug": "cm-to-pixels-for-passport-photo",
-    "primaryKeyword": "3.5 x 4.5 cm in pixels",
-    "tool": "resize-image",
-    "angle": "The arithmetic (cm → inches → pixels at a DPI) with a worked table; show the maths.",
-    "status": "skipped",
-    "reason": "The cm-to-pixel formula and 3.5x4.5 cm table are already covered in what-is-dpi-for-exam-photo and the resize-image tool page."
-  },
-  {
-    "slug": "webp-to-jpg-why-forms-reject-webp",
-    "primaryKeyword": "webp to jpg for online form",
-    "tool": "convert-image",
-    "angle": "Why images saved from WhatsApp or the web are WebP and how to turn them into JPG.",
-    "status": "published",
-    "publishedOn": "2026-12-18"
-  },
-  {
-    "slug": "black-and-white-pdf-of-scanned-documents",
-    "primaryKeyword": "convert scanned pdf to black and white",
-    "tool": "compress-pdf",
-    "angle": "When greyscale is acceptable, how much smaller it gets, and when to keep colour.",
-    "status": "published",
-    "publishedOn": "2026-12-19"
-  },
-  {
-    "slug": "combine-marksheets-into-one-pdf",
-    "primaryKeyword": "combine marksheets into one pdf",
-    "tool": "merge-pdf",
-    "angle": "Ordering 10th, 12th and degree marksheets into one file under the size limit.",
-    "status": "published",
-    "publishedOn": "2026-12-21"
-  },
-  {
-    "slug": "pdf-size-kam-kaise-kare",
-    "primaryKeyword": "pdf ka size kaise kam kare",
-    "tool": "compress-pdf",
-    "angle": "Hinglish-intent query; English body with a short Hinglish summary and Hinglish FAQ questions.",
-    "status": "skipped",
-    "reason": "Same search intent as published guide reduce-pdf-size-without-losing-quality (which already has Hinglish FAQs) and the compress-pdf tool page."
-  },
-  {
-    "slug": "photo-ka-size-kb-me-kaise-kare",
-    "primaryKeyword": "photo ka size kb me kaise kare",
-    "tool": "compress-image",
-    "angle": "Hinglish-intent query; English body with a short Hinglish summary and Hinglish FAQ questions.",
-    "status": "skipped",
-    "reason": "Same intent as guide file-size-should-be-between-kb-error-fix and the compress-image tool and preset pages."
-  },
-  {
-    "slug": "scholarship-form-documents-pdf-size-limit",
-    "primaryKeyword": "scholarship form documents pdf size",
-    "tool": "compress-pdf",
-    "angle": "Fitting income certificate, marksheet and Aadhaar copies into a scholarship portal's PDF limit; cite the portal's own instructions (scholarships.gov.in).",
-    "status": "published",
-    "publishedOn": "2026-12-22"
-  },
-  {
-    "slug": "resume-pdf-under-1mb-for-job-portal",
-    "primaryKeyword": "resume pdf under 1mb for job portal",
-    "tool": "compress-pdf",
-    "angle": "Why a resume PDF is too big (embedded images, scans) and how to shrink it while staying readable; cite an official portal limit only if one is found.",
-    "status": "todo"
-  },
-  {
-    "slug": "photos-to-pdf-in-the-right-order",
-    "primaryKeyword": "multiple photos to one pdf in order",
-    "tool": "jpg-to-pdf",
-    "angle": "Selecting phone photos in the right order, fixing a wrong order, and keeping one PDF under the limit.",
-    "status": "todo"
-  },
-  {
-    "slug": "split-large-pdf-for-email-attachment-limit",
-    "primaryKeyword": "split large pdf for email attachment limit",
-    "tool": "split-pdf",
-    "angle": "Gmail's attachment limit (cite Google support) and splitting a big PDF into parts with Split PDF.",
-    "status": "todo"
-  },
-  {
-    "slug": "remove-page-from-merged-pdf-before-upload",
-    "primaryKeyword": "remove one page from merged pdf",
-    "tool": "organize-pdf",
-    "angle": "Spotting and removing a wrong page after merging, then re-checking page order and size.",
-    "status": "todo"
-  },
-  {
-    "slug": "left-thumb-impression-upload-for-exam-form",
-    "primaryKeyword": "left thumb impression upload for exam form",
-    "tool": "exam-photo-signature",
-    "angle": "Making and scanning a clean thumb impression for the IBPS-style form (240x240 px, KB range); cite the IBPS notification.",
-    "status": "todo"
-  },
-  {
-    "slug": "handwritten-declaration-upload-for-bank-exam",
-    "primaryKeyword": "handwritten declaration upload for bank exam",
-    "tool": "exam-photo-signature",
-    "angle": "Writing, photographing and sizing the declaration (800x400 px, KB range) and the rejection traps such as capitals or someone else's writing; cite the IBPS notification.",
-    "status": "todo"
-  },
-  {
-    "slug": "combine-jpg-and-pdf-into-one-pdf",
-    "primaryKeyword": "combine jpg and pdf into one pdf",
-    "tool": "jpg-to-pdf",
-    "angle": "Mixing photo scans with existing PDFs: convert photos with JPG to PDF, then Merge PDF in order, and check the size.",
-    "status": "todo"
-  },
-  {
-    "slug": "convert-png-to-jpg-for-online-form",
-    "primaryKeyword": "convert png to jpg for online form",
-    "tool": "convert-image",
-    "angle": "Why a form that wants JPG rejects PNG screenshots, converting, and checking the KB range afterwards.",
-    "status": "todo"
-  },
-  {
-    "slug": "remove-password-from-bank-statement-pdf",
-    "primaryKeyword": "remove password from bank statement pdf",
-    "tool": "unlock-pdf",
-    "angle": "Unlocking a password-protected statement you own, using Unlock PDF in the browser; no bank-specific passwords are claimed unless an official bank page states the format.",
-    "status": "todo"
-  }
+ {
+  "slug": "why-online-form-photo-gets-rejected",
+  "primaryKeyword": "photo rejected in online form",
+  "tool": "exam-photo-signature",
+  "angle": "The common rejection causes (size in KB, pixel size, background, face area, format) and how to fix each one.",
+  "status": "published",
+  "publishedOn": "2026-10-31"
+ },
+ {
+  "slug": "convert-iphone-heic-photo-to-jpg-for-online-form",
+  "primaryKeyword": "iphone photo heic to jpg for online form",
+  "tool": "convert-image",
+  "angle": "Why iPhone photos are HEIC, why portals reject them, and how to get a JPG on iPhone and on Android/PC.",
+  "status": "published",
+  "publishedOn": "2026-12-01"
+ },
+ {
+  "slug": "remove-password-from-e-aadhaar-pdf",
+  "primaryKeyword": "e-aadhaar pdf password remove",
+  "tool": "unlock-pdf",
+  "angle": "The e-Aadhaar password format from UIDAI (verify on uidai.gov.in), opening it, and saving an unlocked copy for uploads.",
+  "status": "published",
+  "publishedOn": "2026-12-02"
+ },
+ {
+  "slug": "reduce-pdf-size-without-losing-quality",
+  "primaryKeyword": "reduce pdf size without losing quality",
+  "tool": "compress-pdf",
+  "angle": "What actually makes a PDF big (scanned images vs text), what compression changes, and how to keep text sharp.",
+  "status": "published",
+  "publishedOn": "2026-12-03"
+ },
+ {
+  "slug": "merge-aadhaar-front-and-back-into-one-pdf",
+  "primaryKeyword": "aadhaar front and back in one pdf",
+  "tool": "jpg-to-pdf",
+  "angle": "Two photos of a card into one upload-ready PDF on a phone, with the right page size and file size.",
+  "status": "published",
+  "publishedOn": "2026-12-04"
+ },
+ {
+  "slug": "make-passport-size-photo-at-home-for-printing",
+  "primaryKeyword": "passport size photo at home print",
+  "tool": "passport-photo-sheet",
+  "angle": "Taking the photo, cropping to 35×45 mm, printing a 4×6 sheet at a photo lab; cite the Passport Seva booklet for rules.",
+  "status": "published",
+  "publishedOn": "2026-12-05"
+ },
+ {
+  "slug": "file-size-should-be-between-kb-error-fix",
+  "primaryKeyword": "file size should be between 20kb and 50kb",
+  "tool": "compress-image",
+  "angle": "Fix the portal error for both too-big and too-small files, including why KB means 1000 or 1024 bytes on different portals.",
+  "status": "published",
+  "publishedOn": "2026-12-06"
+ },
+ {
+  "slug": "what-is-dpi-for-exam-photo",
+  "primaryKeyword": "200 dpi photo for exam form",
+  "tool": "resize-image",
+  "angle": "DPI vs pixels vs KB in plain words, when a form's DPI rule matters, and how to set it.",
+  "status": "published",
+  "publishedOn": "2026-12-07"
+ },
+ {
+  "slug": "scan-documents-with-phone-for-government-forms",
+  "primaryKeyword": "scan documents with phone for online form",
+  "tool": "jpg-to-pdf",
+  "angle": "Light, angle, flat surface, crop, then one PDF; how to keep it readable and under the size limit.",
+  "status": "published",
+  "publishedOn": "2026-12-08"
+ },
+ {
+  "slug": "signature-for-online-form-black-ink-white-paper",
+  "primaryKeyword": "signature upload for online form",
+  "tool": "exam-photo-signature",
+  "angle": "Signing, photographing, cropping tight and hitting the KB range; common signature rejection causes.",
+  "status": "published",
+  "publishedOn": "2026-12-09"
+ },
+ {
+  "slug": "watermark-documents-for-kyc-self-attested",
+  "primaryKeyword": "watermark aadhaar copy for kyc",
+  "tool": "watermark-pdf",
+  "angle": "Why people mark copies 'For KYC only' and how to add the mark to a PDF without uploading it anywhere.",
+  "status": "published",
+  "publishedOn": "2026-12-10"
+ },
+ {
+  "slug": "password-protect-pdf-before-sending",
+  "primaryKeyword": "password protect pdf before email",
+  "tool": "protect-pdf",
+  "angle": "When to lock a PDF (salary slips, statements), choosing a password, and sharing it separately.",
+  "status": "published",
+  "publishedOn": "2026-12-11"
+ },
+ {
+  "slug": "upload-only-one-page-of-a-pdf",
+  "primaryKeyword": "extract one page from pdf",
+  "tool": "split-pdf",
+  "angle": "Pulling the one page a form wants (e.g. a marksheet page) out of a long scan.",
+  "status": "published",
+  "publishedOn": "2026-12-12"
+ },
+ {
+  "slug": "fix-sideways-scanned-pdf",
+  "primaryKeyword": "scanned pdf pages sideways fix",
+  "tool": "rotate-pdf",
+  "angle": "Why scans come out sideways and how to fix only the wrong pages losslessly.",
+  "status": "published",
+  "publishedOn": "2026-12-14"
+ },
+ {
+  "slug": "delete-pages-from-pdf-on-phone",
+  "primaryKeyword": "delete pages from pdf on phone",
+  "tool": "organize-pdf",
+  "angle": "Removing blank or wrong pages and reordering before uploading.",
+  "status": "published",
+  "publishedOn": "2026-12-15"
+ },
+ {
+  "slug": "add-page-numbers-to-project-report-pdf",
+  "primaryKeyword": "add page numbers to pdf project report",
+  "tool": "add-page-numbers",
+  "angle": "College project reports and theses: numbering style, skipping the cover page.",
+  "status": "published",
+  "publishedOn": "2026-12-16"
+ },
+ {
+  "slug": "convert-pdf-to-jpg-when-portal-wants-image",
+  "primaryKeyword": "convert pdf to jpg for upload",
+  "tool": "pdf-to-jpg",
+  "angle": "When a portal only accepts JPG but you have a PDF certificate; resolution and size tips.",
+  "status": "published",
+  "publishedOn": "2026-12-17"
+ },
+ {
+  "slug": "crop-signature-from-photo",
+  "primaryKeyword": "crop signature from photo",
+  "tool": "crop-image",
+  "angle": "Getting a clean signature crop from a phone photo of paper.",
+  "status": "skipped",
+  "reason": "Same search intent as the published signature-for-online-form guide (crop tight to the ink) and the crop-image tool page."
+ },
+ {
+  "slug": "cm-to-pixels-for-passport-photo",
+  "primaryKeyword": "3.5 x 4.5 cm in pixels",
+  "tool": "resize-image",
+  "angle": "The arithmetic (cm → inches → pixels at a DPI) with a worked table; show the maths.",
+  "status": "skipped",
+  "reason": "The cm-to-pixel formula and 3.5x4.5 cm table are already covered in what-is-dpi-for-exam-photo and the resize-image tool page."
+ },
+ {
+  "slug": "webp-to-jpg-why-forms-reject-webp",
+  "primaryKeyword": "webp to jpg for online form",
+  "tool": "convert-image",
+  "angle": "Why images saved from WhatsApp or the web are WebP and how to turn them into JPG.",
+  "status": "published",
+  "publishedOn": "2026-12-18"
+ },
+ {
+  "slug": "black-and-white-pdf-of-scanned-documents",
+  "primaryKeyword": "convert scanned pdf to black and white",
+  "tool": "compress-pdf",
+  "angle": "When greyscale is acceptable, how much smaller it gets, and when to keep colour.",
+  "status": "published",
+  "publishedOn": "2026-12-19"
+ },
+ {
+  "slug": "combine-marksheets-into-one-pdf",
+  "primaryKeyword": "combine marksheets into one pdf",
+  "tool": "merge-pdf",
+  "angle": "Ordering 10th, 12th and degree marksheets into one file under the size limit.",
+  "status": "published",
+  "publishedOn": "2026-12-21"
+ },
+ {
+  "slug": "pdf-size-kam-kaise-kare",
+  "primaryKeyword": "pdf ka size kaise kam kare",
+  "tool": "compress-pdf",
+  "angle": "Hinglish-intent query; English body with a short Hinglish summary and Hinglish FAQ questions.",
+  "status": "skipped",
+  "reason": "Same search intent as published guide reduce-pdf-size-without-losing-quality (which already has Hinglish FAQs) and the compress-pdf tool page."
+ },
+ {
+  "slug": "photo-ka-size-kb-me-kaise-kare",
+  "primaryKeyword": "photo ka size kb me kaise kare",
+  "tool": "compress-image",
+  "angle": "Hinglish-intent query; English body with a short Hinglish summary and Hinglish FAQ questions.",
+  "status": "skipped",
+  "reason": "Same intent as guide file-size-should-be-between-kb-error-fix and the compress-image tool and preset pages."
+ },
+ {
+  "slug": "scholarship-form-documents-pdf-size-limit",
+  "primaryKeyword": "scholarship form documents pdf size",
+  "tool": "compress-pdf",
+  "angle": "Fitting income certificate, marksheet and Aadhaar copies into a scholarship portal's PDF limit; cite the portal's own instructions (scholarships.gov.in).",
+  "status": "published",
+  "publishedOn": "2026-12-22"
+ },
+ {
+  "slug": "resume-pdf-under-1mb-for-job-portal",
+  "primaryKeyword": "resume pdf under 1mb for job portal",
+  "tool": "compress-pdf",
+  "angle": "Why a resume PDF is too big (embedded images, scans) and how to shrink it while staying readable; cite an official portal limit only if one is found.",
+  "status": "skipped",
+  "reason": "Same intent as published guide reduce-pdf-size-without-losing-quality and the compress-pdf/to-1mb preset; no official resume-specific size limit could be read."
+ },
+ {
+  "slug": "photos-to-pdf-in-the-right-order",
+  "primaryKeyword": "multiple photos to one pdf in order",
+  "tool": "jpg-to-pdf",
+  "angle": "Selecting phone photos in the right order, fixing a wrong order, and keeping one PDF under the limit.",
+  "status": "skipped",
+  "reason": "Ordering is covered in combine-marksheets-into-one-pdf and the jpg-to-pdf tool page; no official source to add."
+ },
+ {
+  "slug": "split-large-pdf-for-email-attachment-limit",
+  "primaryKeyword": "split large pdf for email attachment limit",
+  "tool": "split-pdf",
+  "angle": "Gmail's attachment limit (cite Google support) and splitting a big PDF into parts with Split PDF.",
+  "status": "skipped",
+  "reason": "Email limits are not set by an official exam/government source; split-pdf tool page covers the workflow."
+ },
+ {
+  "slug": "remove-page-from-merged-pdf-before-upload",
+  "primaryKeyword": "remove one page from merged pdf",
+  "tool": "organize-pdf",
+  "angle": "Spotting and removing a wrong page after merging, then re-checking page order and size.",
+  "status": "skipped",
+  "reason": "Same intent as delete-pages-from-pdf-on-phone and upload-only-one-page-of-a-pdf guides."
+ },
+ {
+  "slug": "left-thumb-impression-upload-for-exam-form",
+  "primaryKeyword": "left thumb impression upload for exam form",
+  "tool": "exam-photo-signature",
+  "angle": "Making and scanning a clean thumb impression for the IBPS-style form (240x240 px, KB range); cite the IBPS notification.",
+  "status": "published",
+  "publishedOn": "2026-12-23"
+ },
+ {
+  "slug": "handwritten-declaration-upload-for-bank-exam",
+  "primaryKeyword": "handwritten declaration upload for bank exam",
+  "tool": "exam-photo-signature",
+  "angle": "Writing, photographing and sizing the declaration (800x400 px, KB range) and the rejection traps such as capitals or someone else's writing; cite the IBPS notification.",
+  "status": "todo"
+ },
+ {
+  "slug": "combine-jpg-and-pdf-into-one-pdf",
+  "primaryKeyword": "combine jpg and pdf into one pdf",
+  "tool": "jpg-to-pdf",
+  "angle": "Mixing photo scans with existing PDFs: convert photos with JPG to PDF, then Merge PDF in order, and check the size.",
+  "status": "todo"
+ },
+ {
+  "slug": "convert-png-to-jpg-for-online-form",
+  "primaryKeyword": "convert png to jpg for online form",
+  "tool": "convert-image",
+  "angle": "Why a form that wants JPG rejects PNG screenshots, converting, and checking the KB range afterwards.",
+  "status": "todo"
+ },
+ {
+  "slug": "remove-password-from-bank-statement-pdf",
+  "primaryKeyword": "remove password from bank statement pdf",
+  "tool": "unlock-pdf",
+  "angle": "Unlocking a password-protected statement you own, using Unlock PDF in the browser; no bank-specific passwords are claimed unless an official bank page states the format.",
+  "status": "todo"
+ },
+ {
+  "slug": "compress-aadhaar-pdf-for-form-upload",
+  "primaryKeyword": "compress aadhaar card pdf for upload",
+  "tool": "compress-pdf",
+  "angle": "Shrinking an e-Aadhaar or scanned Aadhaar PDF to a form's KB limit without losing the QR/number legibility; verify on uidai.gov.in.",
+  "status": "todo"
+ },
+ {
+  "slug": "neet-photo-signature-size-error",
+  "primaryKeyword": "neet photo upload error size",
+  "tool": "exam-photo-signature",
+  "angle": "What to do when the NEET UG form rejects a photo or signature; use the NTA bulletin ranges.",
+  "status": "todo"
+ },
+ {
+  "slug": "pdf-too-large-for-upload-scanned-in-colour",
+  "primaryKeyword": "scanned pdf too large to upload",
+  "tool": "compress-pdf",
+  "angle": "Why colour scans balloon and the quick fixes: grayscale, lower DPI, fewer pages; differs from existing size guides by focusing on scan settings.",
+  "status": "todo"
+ },
+ {
+  "slug": "jpg-too-large-for-signature-field",
+  "primaryKeyword": "signature jpg size 10kb to 20kb",
+  "tool": "compress-image",
+  "angle": "Getting a signature scan under a small KB limit while the ink stays readable; use an official notification range.",
+  "status": "todo"
+ },
+ {
+  "slug": "birth-certificate-pdf-upload-for-age-proof",
+  "primaryKeyword": "age proof pdf upload size admit card birth certificate",
+  "tool": "compress-pdf",
+  "angle": "Preparing the age proof document (10th certificate/birth certificate) as one clear PDF; cite the notification's rules.",
+  "status": "todo"
+ }
 ]

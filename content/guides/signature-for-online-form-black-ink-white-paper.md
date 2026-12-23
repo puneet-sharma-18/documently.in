@@ -77,4 +77,4 @@ IBPS also tells applicants to scan at 200 DPI or more, in true colour, then crop
 
 If your signature is saved inside a PDF, [convert the PDF page to JPG](/guides/convert-pdf-to-jpg-when-portal-wants-image/) first, then crop it.
 
-If your exam needs a signature in a particular place, such as a triple signature or a thumb impression, follow that notice and use the matching preset.
+If your exam needs a signature in a particular place, such as a triple signature or a thumb impression, follow that notice and use the matching preset. For the IBPS thumb impression, see [how to make and upload the left thumb impression](/guides/left-thumb-impression-upload-for-exam-form/).
