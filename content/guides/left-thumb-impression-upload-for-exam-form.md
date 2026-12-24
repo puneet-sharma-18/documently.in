@@ -71,4 +71,6 @@ In all such cases, IBPS says the candidate must specify in the uploaded document
 - **Smudged print:** make a new impression. A bigger file will not fix a blurred print.
 - **Uploaded in the wrong slot:** IBPS says each document must go in its own specified space, so check that the thumb file is in the thumb field.
 
+The handwritten declaration is the next upload in the same IBPS form; see the [handwritten declaration upload guide](/guides/handwritten-declaration-upload-for-bank-exam/).
+
 IBPS also allows you to edit the application and upload again before you submit the form. Check the final preview once, and keep a printout of the application, as the notification advises.

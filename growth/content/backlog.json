@@ -244,7 +244,8 @@
   "primaryKeyword": "handwritten declaration upload for bank exam",
   "tool": "exam-photo-signature",
   "angle": "Writing, photographing and sizing the declaration (800x400 px, KB range) and the rejection traps such as capitals or someone else's writing; cite the IBPS notification.",
-  "status": "todo"
+  "status": "published",
+  "publishedOn": "2026-12-24"
  },
  {
   "slug": "combine-jpg-and-pdf-into-one-pdf",
@@ -300,6 +301,41 @@
   "primaryKeyword": "age proof pdf upload size admit card birth certificate",
   "tool": "compress-pdf",
   "angle": "Preparing the age proof document (10th certificate/birth certificate) as one clear PDF; cite the notification's rules.",
+  "status": "todo"
+ },
+ {
+  "slug": "pdf-page-size-a4-for-document-upload",
+  "primaryKeyword": "a4 size pdf for document upload",
+  "tool": "jpg-to-pdf",
+  "angle": "Why portals ask for A4 PDFs, how a phone-photo PDF ends up the wrong page size, and how to make it A4 with JPG to PDF; cite an official notification that states A4.",
+  "status": "todo"
+ },
+ {
+  "slug": "pdf-shows-blurry-after-compression",
+  "primaryKeyword": "pdf blurry after compressing for upload",
+  "tool": "compress-pdf",
+  "angle": "Staying readable when a notification says 'clear and readable' under a KB cap: choose the right target, check zoom, and what to do if the limit is too tight.",
+  "status": "todo"
+ },
+ {
+  "slug": "merge-class-10-and-12-marksheets-into-one-pdf",
+  "primaryKeyword": "class 10 and 12 marksheet in one pdf",
+  "tool": "merge-pdf",
+  "angle": "Ordering and merging certificates when a form allows a single PDF slot; must cite a notification that allows one combined file, else skip.",
+  "status": "todo"
+ },
+ {
+  "slug": "photo-looks-stretched-after-resize-for-form",
+  "primaryKeyword": "photo stretched after resize for form",
+  "tool": "exam-photo-signature",
+  "angle": "Why resizing without a locked crop distorts faces, and how the locked crop box keeps the aspect ratio for a form photo; cite an official size spec.",
+  "status": "todo"
+ },
+ {
+  "slug": "upload-failed-file-type-not-supported-pdf-jpg",
+  "primaryKeyword": "file type not supported error on form upload",
+  "tool": "convert-image",
+  "angle": "Reading the 'file type not supported' error: extension vs real format, converting to JPG or PDF, and checking the notification's allowed types.",
   "status": "todo"
  }
 ]
