@@ -27,6 +27,8 @@ To pull one page out of a long PDF, open [Split PDF](/split-pdf/), choose **Pick
 
 Most application forms give each document its own upload slot. The IBPS CRP CSA notification (July 2025) is one real example: it asks for the SSC/10th certificate as a PDF in A4 size, not larger than 500 KB, and says documents must be uploaded "at the specified spaces only".
 
+The same slot rule applies to age proof; see [preparing a birth certificate or 10th certificate PDF](/guides/birth-certificate-pdf-upload-for-age-proof/).
+
 That is a problem if your scan, or a DigiLocker or college download, is one big PDF with every certificate or a dozen statement pages. You do not need to rescan. You only need the right page, in its own file.
 
 Pulling out pages also helps in two other situations:

@@ -32,7 +32,7 @@ Some portals give you a single upload slot for all your marksheets. The DST INSP
 
 Other institutions are more relaxed. The IIM Amritsar admissions FAQ says a consolidated mark sheet of all semesters can be uploaded as it is, and otherwise tells applicants to "club all the mark sheets into one single .pdf file". Rules differ by portal and year, so read the current notification before you merge anything.
 
-If the form has a separate field for each marksheet, do not merge. Upload each file in its own slot.
+If the form has a separate field for each marksheet, do not merge. Upload each file in its own slot. For a single age proof certificate, see [the birth certificate PDF guide](/guides/birth-certificate-pdf-upload-for-age-proof/).
 
 ## How do I merge marksheets on my phone?
 

@@ -252,28 +252,32 @@
   "primaryKeyword": "combine jpg and pdf into one pdf",
   "tool": "jpg-to-pdf",
   "angle": "Mixing photo scans with existing PDFs: convert photos with JPG to PDF, then Merge PDF in order, and check the size.",
-  "status": "todo"
+  "status": "skipped",
+  "reason": "duplicate intent: JPG to PDF then Merge PDF flow already covered in combine-marksheets-into-one-pdf and merge-aadhaar-front-and-back-into-one-pdf"
  },
  {
   "slug": "convert-png-to-jpg-for-online-form",
   "primaryKeyword": "convert png to jpg for online form",
   "tool": "convert-image",
   "angle": "Why a form that wants JPG rejects PNG screenshots, converting, and checking the KB range afterwards.",
-  "status": "todo"
+  "status": "skipped",
+  "reason": "near-duplicate of webp-to-jpg-why-forms-reject-webp (same Convert Image flow and IBPS JPG source)"
  },
  {
   "slug": "remove-password-from-bank-statement-pdf",
   "primaryKeyword": "remove password from bank statement pdf",
   "tool": "unlock-pdf",
   "angle": "Unlocking a password-protected statement you own, using Unlock PDF in the browser; no bank-specific passwords are claimed unless an official bank page states the format.",
-  "status": "todo"
+  "status": "skipped",
+  "reason": "no official source for bank statement passwords"
  },
  {
   "slug": "compress-aadhaar-pdf-for-form-upload",
   "primaryKeyword": "compress aadhaar card pdf for upload",
   "tool": "compress-pdf",
   "angle": "Shrinking an e-Aadhaar or scanned Aadhaar PDF to a form's KB limit without losing the QR/number legibility; verify on uidai.gov.in.",
-  "status": "todo"
+  "status": "skipped",
+  "reason": "uidai.gov.in pages unreachable from agent network, no official source readable"
  },
  {
   "slug": "neet-photo-signature-size-error",
@@ -301,7 +305,8 @@
   "primaryKeyword": "age proof pdf upload size admit card birth certificate",
   "tool": "compress-pdf",
   "angle": "Preparing the age proof document (10th certificate/birth certificate) as one clear PDF; cite the notification's rules.",
-  "status": "todo"
+  "status": "published",
+  "publishedOn": "2026-12-25"
  },
  {
   "slug": "pdf-page-size-a4-for-document-upload",
