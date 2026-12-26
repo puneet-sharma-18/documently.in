@@ -51,7 +51,7 @@ For a pasted passport photo, the booklet lists these points (read the current bo
 
 1. Open [Passport Photo Sheet](/passport-photo-sheet/) and select your photo. It is processed in your browser and is never uploaded.
 2. Choose the size **35 × 45 mm** and paper **4×6 in**.
-3. Drag the crop box so your face and shoulders fill it, with a little space above the head. If you want to trim the picture first, use [Crop Image](/crop-image/).
+3. Drag the crop box so your face and shoulders fill it, with a little space above the head. If you want to trim the picture first, use [Crop Image](/crop-image/). If a resized photo ever looks stretched, see [why a form photo looks stretched](/guides/photo-looks-stretched-after-resize-for-form/).
 4. Tap **Make photo sheet** and download the JPG.
 
 You get eight copies in two rows of four, with 2 mm gaps and thin grey cut lines. The pixel maths is simple: 35 mm ÷ 25.4 × 300 DPI ≈ 413 px, and 45 mm ÷ 25.4 × 300 ≈ 531 px, so each photo is 413 × 531 px and a 4×6 inch sheet is 1800 × 1200 px.

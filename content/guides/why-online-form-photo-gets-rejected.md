@@ -70,7 +70,7 @@ Numbers change between exams and years, so treat this as an example and check th
 These pass the upload check but can still sink an application.
 
 - **Wrong background.** IBPS PO 2026 wants a light-coloured, preferably white, background. NEET UG 2026 asks for a white background.
-- **Face too small.** NEET UG 2026 says 80% of the image should be the candidate's face, with ears visible and no mask. The bulletin allows the photo in colour or black and white, but IBPS PO 2026 asks for a colour photo, so follow your own notice. A full-length or half-body shot fails this even at the right KB.
+- **Face too small.** NEET UG 2026 says 80% of the image should be the candidate's face, with ears visible and no mask. The bulletin allows the photo in colour or black and white, but IBPS PO 2026 asks for a colour photo, so follow your own notice. A full-length or half-body shot fails this even at the right KB. A face that looks stretched after resizing is a related risk; the [stretched photo guide](/guides/photo-looks-stretched-after-resize-for-form/) shows how to crop before you resize.
 - **Blurred or smudged.** The IBPS PO 2026 notification says that if the face in the photograph, or the signature, is unclear or smudged, the candidate's application form shall be rejected.
 - **Caps, hats or dark glasses.** IBPS PO 2026 doesn't accept caps, hats or dark glasses; religious headwear is allowed if it doesn't cover the face. NEET UG 2026 allows spectacles only if you wear them regularly. For the SSC CGL 2026 live photo, the notice says no cap, mask or spectacles.
 - **Old or edited photos.** NEET UG 2026 asked for a photo taken on or after 1 January 2026, and says Polaroid and computer-generated photos are not acceptable.
