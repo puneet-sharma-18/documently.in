@@ -84,3 +84,5 @@ If the file is still above the limit after black and white, try these in order:
 For a wider look at shrinking a PDF without blurring the text, read [reduce PDF size without losing quality](/guides/reduce-pdf-size-without-losing-quality/).
 
 Rules change with each recruitment cycle and each portal update, so always check the current notice for your form.
+
+If your PDF is already blurry from compression, see [how to fix a blurry PDF after compressing](/guides/pdf-shows-blurry-after-compression/).
