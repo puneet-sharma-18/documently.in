@@ -33,7 +33,7 @@ Online uploads for exams and jobs are a different thing. Those ask for a JPG und
 For a pasted passport photo, the booklet lists these points (read the current booklet, as rules can change):
 
 - One recent **colour** photo, **4.5 cm long × 3.5 cm wide**. Black-and-white photos are not accepted.
-- Plain **white background**, with dark-coloured clothing.
+- Plain **white background**, with dark-coloured clothing. For an exam form, see [what to do if the background is not white](/guides/photo-background-not-white-for-exam-form/).
 - Frontal view of the full face, eyes open, both edges of the face and both ears visible, head in the centre of the frame.
 - Natural expression, with no grinning, frowning or raised eyebrows.
 - Printed on **good quality photo paper**, clear, with continuous-tone quality. **A computer print will not be accepted.**

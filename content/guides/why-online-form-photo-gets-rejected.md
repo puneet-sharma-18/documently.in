@@ -85,6 +85,8 @@ These pass the upload check but can still sink an application.
 4. Keep the original camera file. Don't use a copy forwarded on WhatsApp; it is already compressed and looks soft once you shrink it again.
 5. Zoom in before you move on. If the eyes aren't sharp, retake it now, not after submitting.
 
+If the background is the problem, the [photo background guide](/guides/photo-background-not-white-for-exam-form/) covers how to retake it.
+
 ## Fix the file in under a minute
 
 1. Open [Exam Photo & Signature](/exam-photo-signature/), or the preset page for your exam.

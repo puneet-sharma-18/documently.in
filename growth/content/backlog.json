@@ -332,7 +332,8 @@
     "primaryKeyword": "class 10 and 12 marksheet in one pdf",
     "tool": "merge-pdf",
     "angle": "Ordering and merging certificates when a form allows a single PDF slot; must cite a notification that allows one combined file, else skip.",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "duplicate intent: overlaps combine-marksheets-into-one-pdf"
   },
   {
     "slug": "photo-looks-stretched-after-resize-for-form",
@@ -347,21 +348,24 @@
     "primaryKeyword": "file type not supported error on form upload",
     "tool": "convert-image",
     "angle": "Reading the 'file type not supported' error: extension vs real format, converting to JPG or PDF, and checking the notification's allowed types.",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "duplicate intent: overlaps webp-to-jpg and heic-to-jpg guides"
   },
   {
     "slug": "pdf-too-many-pages-for-upload-limit",
     "primaryKeyword": "pdf page limit exceeded on form upload",
     "tool": "split-pdf",
     "angle": "Reading a page-count or size error, trimming to the required pages; must cite a notification with a page or size cap.",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "duplicate intent: overlaps delete-pages-from-pdf-on-phone and upload-only-one-page-of-a-pdf; no page-cap source"
   },
   {
     "slug": "photo-background-not-white-for-exam-form",
     "primaryKeyword": "photo background not white for exam form",
     "tool": "exam-photo-signature",
     "angle": "Shooting against a light background and what the notification says about background colour; cite IBPS Annexure III.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-28"
   },
   {
     "slug": "signature-too-small-or-too-large-kb-error",
