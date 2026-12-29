@@ -67,7 +67,7 @@ The notification lists these reasons. Check each one before you upload.
 - **Written by someone else:** IBPS says the signature, left thumb impression and handwritten declaration must be of the applicant and not of any other person.
 - **Capital letters or another language:** IBPS says text in capitals or in any language other than English makes the application invalid.
 - **Unclear or smudged:** the notification says an unclear or smudged declaration can lead to rejection of the application form.
-- **Wrong field:** each document has its own space, so do not upload the declaration in the signature box.
+- **Wrong field:** each document has its own space, so do not upload the declaration in the signature box. If a file already went into the wrong place, [fix it before you submit](/guides/photo-and-signature-uploaded-in-wrong-slot/).
 
 Keep a copy of the paper you wrote. The notification also says that if the handwriting on the declaration is later found, by expert analysis, to be different from yours, the candidature will be cancelled. So write it in your normal hand, the same way you will write during the exam process.
 

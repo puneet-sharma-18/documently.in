@@ -372,20 +372,66 @@
     "primaryKeyword": "signature size error on online form",
     "tool": "exam-photo-signature",
     "angle": "Fixing a signature that is under or over the KB range, with the IBPS 10-20 KB example.",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "duplicate intent: overlaps file-size-should-be-between-kb-error-fix and signature-for-online-form-black-ink-white-paper"
   },
   {
     "slug": "rotate-photo-sideways-after-upload",
     "primaryKeyword": "photo uploads sideways on online form",
     "tool": "crop-image",
     "angle": "Why phone photos show rotated on portals (EXIF) and how to fix before upload.",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "no official source readable for portal/EXIF orientation claims; revisit if an exam body documents it"
   },
   {
     "slug": "compress-pdf-iphone-for-form-upload",
     "primaryKeyword": "compress pdf on iphone for form upload",
     "tool": "compress-pdf",
     "angle": "Phone-only workflow from Files app to a portal upload.",
+    "status": "skipped",
+    "reason": "Apple Files app support pages unreadable from agent network; no verifiable iPhone steps"
+  },
+  {
+    "slug": "photo-and-signature-uploaded-in-wrong-slot",
+    "primaryKeyword": "photo uploaded in signature place exam form",
+    "tool": "exam-photo-signature",
+    "angle": "Checking the preview and swapping a photo and signature uploaded in the wrong field; IBPS notes say wrong slot can mean admission denied.",
+    "status": "published",
+    "publishedOn": "2026-12-29"
+  },
+  {
+    "slug": "live-photo-capture-for-bank-exam-registration",
+    "primaryKeyword": "live photograph capture webcam mobile exam form",
+    "tool": "exam-photo-signature",
+    "angle": "How the IBPS live capture differs from the uploaded photo and what to prepare; must cite the notification.",
+    "status": "todo"
+  },
+  {
+    "slug": "clear-and-readable-certificate-pdf-upload",
+    "primaryKeyword": "certificate pdf unclear smudged rejected upload",
+    "tool": "compress-pdf",
+    "angle": "Keeping a scanned certificate readable inside the size cap; cite notification clarity rules.",
+    "status": "todo"
+  },
+  {
+    "slug": "photo-with-glasses-for-exam-form",
+    "primaryKeyword": "photo with glasses for exam form",
+    "tool": "exam-photo-signature",
+    "angle": "Glare, tinted lenses and headwear rules for a form photo, from the notification.",
+    "status": "todo"
+  },
+  {
+    "slug": "signature-in-capital-letters-rejected",
+    "primaryKeyword": "signature in capital letters not accepted exam form",
+    "tool": "exam-photo-signature",
+    "angle": "Why a block-letter signature fails and how to redo and upload it; cite IBPS clause (20).",
+    "status": "todo"
+  },
+  {
+    "slug": "name-on-photo-must-match-id-bank-form",
+    "primaryKeyword": "photo and signature must match across exam stages",
+    "tool": "exam-photo-signature",
+    "angle": "Keeping the same photo and signature through the selection process; cite IBPS clauses (20),(21).",
     "status": "todo"
   }
 ]
