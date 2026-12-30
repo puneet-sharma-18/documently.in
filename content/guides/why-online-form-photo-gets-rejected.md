@@ -75,7 +75,7 @@ These pass the upload check but can still sink an application.
 - **Caps, hats or dark glasses.** IBPS PO 2026 doesn't accept caps, hats or dark glasses; religious headwear is allowed if it doesn't cover the face. NEET UG 2026 allows spectacles only if you wear them regularly. For the SSC CGL 2026 live photo, the notice says no cap, mask or spectacles.
 - **Old or edited photos.** NEET UG 2026 asked for a photo taken on or after 1 January 2026, and says Polaroid and computer-generated photos are not acceptable.
 - **A photo of a photo.** SSC CGL 2026 captures your photo live and says applications where the candidate captured a pre-existing photograph will be rejected.
-- **Doesn't match you.** IBPS PO 2026 and NEET UG 2026 also capture a live photo, and NEET matches it with your Aadhaar photo. Upload a recent, true likeness.
+- **Doesn't match you.** IBPS PO 2026 and NEET UG 2026 also capture a live photo, and NEET matches it with your Aadhaar photo. Upload a recent, true likeness. For the IBPS webcam and phone steps, see the [live photo capture guide](/guides/live-photo-capture-for-bank-exam-registration/).
 
 ## How to take a photo that passes
 

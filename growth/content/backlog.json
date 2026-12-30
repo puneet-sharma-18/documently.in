@@ -404,7 +404,8 @@
     "primaryKeyword": "live photograph capture webcam mobile exam form",
     "tool": "exam-photo-signature",
     "angle": "How the IBPS live capture differs from the uploaded photo and what to prepare; must cite the notification.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-30"
   },
   {
     "slug": "clear-and-readable-certificate-pdf-upload",
@@ -432,6 +433,41 @@
     "primaryKeyword": "photo and signature must match across exam stages",
     "tool": "exam-photo-signature",
     "angle": "Keeping the same photo and signature through the selection process; cite IBPS clauses (20),(21).",
+    "status": "todo"
+  },
+  {
+    "slug": "scanner-dpi-settings-to-get-photo-under-50kb",
+    "primaryKeyword": "scanner dpi settings photo under 50kb exam form",
+    "tool": "compress-image",
+    "angle": "What the notification tells you to change (DPI, colours) when a scanned photo is over 50 KB, then the browser shortcut; cite IBPS Annexure III.",
+    "status": "todo"
+  },
+  {
+    "slug": "name-change-proof-upload-for-bank-exam-form",
+    "primaryKeyword": "name changed marriage certificate gazette upload exam form",
+    "tool": "merge-pdf",
+    "angle": "Which proof the IBPS notification accepts for a changed name and how to scan and combine it; cite the notification.",
+    "status": "todo"
+  },
+  {
+    "slug": "photo-with-mask-or-shadow-rejected-live-capture",
+    "primaryKeyword": "photo shadow on face blurred mask not accepted exam form",
+    "tool": "exam-photo-signature",
+    "angle": "Do's and don'ts of the capture step: shadow, mask, distorted face, small photo; cite IBPS Annexure III.",
+    "status": "todo"
+  },
+  {
+    "slug": "sunny-day-photo-squinting-harsh-shadows-form",
+    "primaryKeyword": "photo harsh shadow squinting sun exam form",
+    "tool": "exam-photo-signature",
+    "angle": "Lighting a form photo outdoors using the notification's sun and shade advice; cite IBPS Annexure III.",
+    "status": "todo"
+  },
+  {
+    "slug": "keep-copies-of-uploaded-photo-for-later-exam-stages",
+    "primaryKeyword": "keep same photograph for exam stages copy of uploaded photo",
+    "tool": "exam-photo-signature",
+    "angle": "Why to save the uploaded files and the printout for later stages; cite IBPS clause on retaining copies.",
     "status": "todo"
   }
 ]

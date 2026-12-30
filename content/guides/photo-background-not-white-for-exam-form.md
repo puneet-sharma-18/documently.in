@@ -72,4 +72,4 @@ If the portal still says the photo is wrong after you fix the background, read t
 
 ## Should I check the live photo capture too?
 
-Some forms also ask for a live photo from your webcam or phone camera. The IBPS notification says to capture it against a light-coloured, preferably white, background with adequate light. Sit in front of the same wall you used for the upload photo, so both pictures match.
+Some forms also ask for a live photo from your webcam or phone camera. The IBPS notification says to capture it against a light-coloured, preferably white, background with adequate light. Sit in front of the same wall you used for the upload photo, so both pictures match. The full webcam and phone steps are in the [live photo capture guide](/guides/live-photo-capture-for-bank-exam-registration/).
