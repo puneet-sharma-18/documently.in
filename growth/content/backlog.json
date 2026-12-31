@@ -412,14 +412,16 @@
     "primaryKeyword": "certificate pdf unclear smudged rejected upload",
     "tool": "compress-pdf",
     "angle": "Keeping a scanned certificate readable inside the size cap; cite notification clarity rules.",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "Same intent as pdf-shows-blurry-after-compression, black-and-white-pdf-of-scanned-documents and birth-certificate-pdf-upload-for-age-proof (readable certificate within the size cap)."
   },
   {
     "slug": "photo-with-glasses-for-exam-form",
     "primaryKeyword": "photo with glasses for exam form",
     "tool": "exam-photo-signature",
     "angle": "Glare, tinted lenses and headwear rules for a form photo, from the notification.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2026-12-31"
   },
   {
     "slug": "signature-in-capital-letters-rejected",

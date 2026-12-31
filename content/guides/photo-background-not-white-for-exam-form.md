@@ -40,7 +40,7 @@ Retaking takes about two minutes and is safer than an edit. A portal or a review
 1. Stand about one arm's length from a plain light wall, a white bedsheet or a sheet of chart paper stuck to the wall.
 2. Face a window or stay in open shade, so light falls on your face. The IBPS notification advises placing yourself in the shade on a sunny day, or keeping the sun behind you, so you are not squinting and there are no harsh shadows.
 3. Ask someone to hold the phone at eye level, or prop it up and use the timer. A phone held low or high stretches the face.
-4. Look straight at the camera with a relaxed face. Remove caps and dark glasses. The notification does not accept them, though religious headwear is allowed if it does not cover the face.
+4. Look straight at the camera with a relaxed face. Remove caps and dark glasses; if you wear clear glasses, see the [guide on photos with glasses](/guides/photo-with-glasses-for-exam-form/). The notification does not accept them, though religious headwear is allowed if it does not cover the face.
 5. Take 3–4 shots and keep the sharpest one.
 
 Avoid flash if you can. If you must use it, make sure there is no red-eye, as the notification says.

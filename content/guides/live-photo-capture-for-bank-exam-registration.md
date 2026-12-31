@@ -62,7 +62,7 @@ The notification has a "Do's and Don'ts of Photo Capture" table. Here it is in s
 | Keep the photograph passport size | Shadow on face, not facing the camera, distorted face, face covered with a mask, or a blurred image |
 | | Take the photo in the dark or against an improper background |
 
-For fixing a dull or patchy background, see the [photo background guide](/guides/photo-background-not-white-for-exam-form/).
+For fixing a dull or patchy background, see the [photo background guide](/guides/photo-background-not-white-for-exam-form/). If you wear glasses, read [how to avoid glare in a photo with glasses](/guides/photo-with-glasses-for-exam-form/).
 
 ## Why must the live photo match my uploaded photo?
 
