@@ -428,14 +428,16 @@
     "primaryKeyword": "signature in capital letters not accepted exam form",
     "tool": "exam-photo-signature",
     "angle": "Why a block-letter signature fails and how to redo and upload it; cite IBPS clause (20).",
-    "status": "todo"
+    "status": "skipped",
+    "reason": "Duplicate intent: covered by signature-for-online-form-black-ink-white-paper (IBPS clause 20 capital-letters rule and FAQ)"
   },
   {
-    "slug": "name-on-photo-must-match-id-bank-form",
+    "slug": "same-photo-and-signature-for-all-exam-stages",
     "primaryKeyword": "photo and signature must match across exam stages",
     "tool": "exam-photo-signature",
     "angle": "Keeping the same photo and signature through the selection process; cite IBPS clauses (20),(21).",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2027-01-01"
   },
   {
     "slug": "scanner-dpi-settings-to-get-photo-under-50kb",

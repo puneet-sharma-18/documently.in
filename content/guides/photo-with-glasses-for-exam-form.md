@@ -72,6 +72,6 @@ The tool runs in your browser, so your photo does not leave your device while yo
 
 The notification says the photo you upload must be of appropriate size and clearly visible. If the portal shows an error, read it for a size or format problem first, and use the [file-size error guide](/guides/file-size-should-be-between-kb-error-fix/) when the number is the issue.
 
-If the size is fine and the picture is the issue, retake it without glare. A photo you can keep using is also helpful, because the notification advises that the same photograph must be produced at various stages of the process.
+If the size is fine and the picture is the issue, retake it without glare. A photo you can keep using is also helpful, because the notification advises that the same photograph must be produced at various stages of the process. See [keeping the same photo and signature at every stage](/guides/same-photo-and-signature-for-all-exam-stages/).
 
 Rules differ by exam and year, so read the photograph section of the current notification for the form you are filling. Use the official instructions if they differ from this page.

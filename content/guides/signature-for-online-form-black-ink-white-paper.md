@@ -40,7 +40,7 @@ Because 140 ÷ 60 is about 2.3, a signature strip is a wide rectangle, not a squ
 ## How do I make the signature step by step?
 
 1. Take a clean white sheet and a black ink pen. A fresh gel or ball pen gives a darker line than a pencil or a faded marker.
-2. Sign in the middle of the sheet in the same style you use at the exam. IBPS says a signature that does not match the one signed at the exam can lead to disqualification.
+2. Sign in the middle of the sheet in the same style you use at the exam. IBPS says a signature that does not match the one signed at the exam can lead to disqualification. Keep the file and [use the same photo and signature at every stage](/guides/same-photo-and-signature-for-all-exam-stages/).
 3. Place the sheet flat on a table near a window. Photograph it from straight above, so the paper edges look parallel to the screen.
 4. Open [Crop Image](/crop-image/) and pick the 3:1 signature shape, or open the Exam Photo & Signature tool, which locks the box to the form's shape. Drag the box so it hugs the ink with only a thin white margin.
 5. Check the KB range on the form and make sure the tool uses it. For IBPS PO there is a ready [IBPS PO preset](/exam-photo-signature/ibps-po/).
