@@ -444,7 +444,8 @@
     "primaryKeyword": "scanner dpi settings photo under 50kb exam form",
     "tool": "compress-image",
     "angle": "What the notification tells you to change (DPI, colours) when a scanned photo is over 50 KB, then the browser shortcut; cite IBPS Annexure III.",
-    "status": "todo"
+    "status": "published",
+    "publishedOn": "2027-01-02"
   },
   {
     "slug": "name-change-proof-upload-for-bank-exam-form",
@@ -472,6 +473,41 @@
     "primaryKeyword": "keep same photograph for exam stages copy of uploaded photo",
     "tool": "exam-photo-signature",
     "angle": "Why to save the uploaded files and the printout for later stages; cite IBPS clause on retaining copies.",
+    "status": "todo"
+  },
+  {
+    "slug": "save-photo-as-jpg-with-paint-for-exam-form",
+    "primaryKeyword": "save photo as jpg paint resize exam form",
+    "tool": "convert-image",
+    "angle": "The notification's Paint / Save As route to JPG and crop-then-resize, and the browser alternative; cite IBPS Annexure III.",
+    "status": "todo"
+  },
+  {
+    "slug": "jpg-vs-jpeg-file-extension-exam-form",
+    "primaryKeyword": "jpg vs jpeg file extension exam form upload",
+    "tool": "convert-image",
+    "angle": "IBPS accepts JPG or JPEG names like image01.jpg; what to do when a file has another extension; cite IBPS Annexure III.",
+    "status": "todo"
+  },
+  {
+    "slug": "crop-photo-to-edge-before-upload-editor",
+    "primaryKeyword": "crop photo to the edge before upload editor exam form",
+    "tool": "crop-image",
+    "angle": "Crop in the scanner to the edge, then again in the upload editor; cite IBPS Annexure III.",
+    "status": "todo"
+  },
+  {
+    "slug": "unclear-smudged-preview-re-upload-exam-form",
+    "primaryKeyword": "smudged unclear image preview re-upload exam form",
+    "tool": "exam-photo-signature",
+    "angle": "Using the upload preview to check clarity and re-upload; cite IBPS Annexure III procedure.",
+    "status": "todo"
+  },
+  {
+    "slug": "ssc-certificate-pdf-under-500kb-bank-exam-form",
+    "primaryKeyword": "10th certificate pdf under 500kb bank exam form",
+    "tool": "compress-pdf",
+    "angle": "The PDF/A4/500 KB certificate rule and how to hit it; cite IBPS Annexure III and check overlap with existing guides.",
     "status": "todo"
   }
 ]

@@ -54,7 +54,7 @@ Read your own form's notification. The IBPS CRP PO/MT-XVI notification (30 June 
 
 You can check the notification's own maths. 240 pixels ÷ 200 DPI = 1.2 inch, which is about 3 cm. 800 ÷ 200 = 4 inch, about 10 cm, and 400 ÷ 200 = 2 inch, about 5 cm. So 200 DPI is how those cm sizes were worked out.
 
-The same notification's scanning section says to set the scanner resolution to a minimum of 200 dpi. That is advice for scanning a paper document, not a rule about the DPI tag in your final JPG.
+The same notification's scanning section says to set the scanner resolution to a minimum of 200 dpi. That is advice for scanning a paper document, not a rule about the DPI tag in your final JPG. If a scanned photo is over the 50 KB limit, see [scanner DPI settings for a photo under 50 KB](/guides/scanner-dpi-settings-to-get-photo-under-50kb/).
 
 One more thing to notice: the photograph is listed as 4.5 cm × 3.5 cm, but the pixel size is 200 × 230. At 200 DPI, 200 × 230 pixels prints at about 2.5 × 2.9 cm. When cm and pixels disagree, match the pixels, since that is the figure the form lists as the preferred size.
 

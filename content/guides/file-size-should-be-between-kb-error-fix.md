@@ -42,7 +42,7 @@ On Android, open the photo in Files or Gallery and look under Details. On iPhone
 4. Tap Compress, then check the size on the result card.
 5. Download the JPG and upload it.
 
-The tool keeps the highest JPEG quality that fits under the limit and shrinks the dimensions only if quality alone cannot get there. In our tests, two phone photos totalling 10.4 MB came out at 48 KB and 47 KB. The file is processed in your browser and is not uploaded.
+The tool keeps the highest JPEG quality that fits under the limit and shrinks the dimensions only if quality alone cannot get there. In our tests, two phone photos totalling 10.4 MB came out at 48 KB and 47 KB. The file is processed in your browser and is not uploaded. If the big file is a scan, see the [scanner DPI settings for a photo under 50 KB](/guides/scanner-dpi-settings-to-get-photo-under-50kb/).
 
 ## How do I fix a file that is too small?
 
